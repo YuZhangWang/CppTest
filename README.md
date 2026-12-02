@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/46Test` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppTest`](https://github.com/YuZhangWang/CppTest) |
-| 配套博客 | [Test](https://yuzhang.wang/project-cpp-test/) |
+| 配套博客 | [Test](https://yuzhang.wang/246-cpp-test/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ void Array::ShowValue()
 
 ## 相关文章
 
-- 博客文章：[Test](https://yuzhang.wang/project-cpp-test/)
+- 博客文章：[Test](https://yuzhang.wang/246-cpp-test/)
 - GitHub 仓库：[CppTest](https://github.com/YuZhangWang/CppTest)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
